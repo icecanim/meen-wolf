@@ -1,0 +1,13 @@
+# Bu dosya tools/csp.mjs tarafından üretilir (elle düzenlemeyin).
+/*
+  Strict-Transport-Security: max-age=63072000; includeSubDomains
+  X-Content-Type-Options: nosniff
+  X-Frame-Options: DENY
+  Referrer-Policy: strict-origin-when-cross-origin
+  Permissions-Policy: camera=(), microphone=(), geolocation=(), payment=(), usb=(), interest-cohort=()
+  Cross-Origin-Opener-Policy: same-origin
+  Cross-Origin-Resource-Policy: same-origin
+  X-Permitted-Cross-Domain-Policies: none
+  Content-Security-Policy: default-src 'self'; script-src 'self' 'sha256-eCP65Ueyz0U/Udjk1n8PNfzJ/RXmSQVerePUKHpx7ZI=' 'sha256-bdsqpj5+DSlgbRY33E3GaQhYlDTrLYX30DRdjUkXMg0=' 'sha256-Q1B51GC0ERP0vtIoHjvCKPclfQ+HzjF+woQWDpZmebk='; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; font-src https://fonts.gstatic.com; img-src 'self' data:; connect-src 'self'; media-src 'none'; object-src 'none'; base-uri 'none'; form-action 'self'; frame-ancestors 'none'; upgrade-insecure-requests
+/meenwolf.gif
+  Cache-Control: public, max-age=86400

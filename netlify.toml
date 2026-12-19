@@ -1,0 +1,11 @@
+[build]
+  publish = "static"
+
+[build.environment]
+  NODE_VERSION = "20"
+
+[[headers]]
+  for = "/launcher/*"
+  [headers.values]
+    Content-Type = "application/octet-stream"
+    Content-Disposition = "attachment"
